@@ -1,0 +1,9 @@
+Welcome to the CCNA wiki!
+<ul style="box-sizing: inherit; margin: 0px 0px 15px; padding: 0px 0px 0px 20px; list-style: disc; font-size: 16px; color: rgb(0, 0, 0); font-family: Arial, sans-serif; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;">
+    <li style="box-sizing: inherit;"><strong style="box-sizing: inherit; font-weight: bold;">Network Fundamentals</strong> &ndash; routers, switches, cabling, TCP and UDP, IPv4 and IPv6</li>
+    <li style="box-sizing: inherit;"><strong style="box-sizing: inherit; font-weight: bold;">IP Connectivity</strong> &ndash; IP routing, OSPFv2</li>
+    <li style="box-sizing: inherit;"><strong style="box-sizing: inherit; font-weight: bold;">IP Services</strong> &ndash; NTP, DHCP, QoS, SNMP</li>
+    <li style="box-sizing: inherit;"><strong style="box-sizing: inherit; font-weight: bold;">Security Fundamentals</strong> &ndash; VPNs, wireless security, port security</li>
+    <li style="box-sizing: inherit;"><strong style="box-sizing: inherit; font-weight: bold;">Network Access</strong> &ndash; VLANs and trunking, EtherChannel</li>
+    <li style="box-sizing: inherit; line-height: 1.5;"><strong style="box-sizing: inherit; font-weight: bold;">Automation and Programmability</strong> &ndash; REST APIs, Puppet, Chef, JSON, SDN</li>
+</ul>
